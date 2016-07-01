@@ -6,5 +6,6 @@
 * **DefaultCompColor.jsx** - Fast set background color for active composition
 * **FadeInLayers.jsx** - Set inPoint and create opacity transition in current time for selected layers
 * **SwapLayersOrder.jsx** - Shift selected layers
+* **StokeRound.jsx** - Set all stroke caps and joins to round in selected layers
  
 
